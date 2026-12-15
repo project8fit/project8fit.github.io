@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 8 – 8-week fitness &amp; nutrition guides</title>
+<meta name="description" content="Three 8-week digital guides: IRON UP for healthy mass gain, RAZOR for fat loss, REFORGE for recomposition. Cheap real food, simple training and a weekly plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E0F12;--card:#16181C;--line:#2A2D34;--ink:#F4F1EA;--mut:#C9C5BC;--dim:#A9A59C;--g:#FF7A33;--c:#3DDC97;--r:#5CC8FF}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.1}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 26px;border-radius:14px;text-decoration:none;font-weight:900;font-size:18px;color:#0E0F12}
+.btn:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:18px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:26px}.logo b{color:var(--g)}
+.hero{text-align:center;padding:48px 0 60px}
+.hero .k{color:var(--dim);font-weight:700}
+.hero h1{font-size:clamp(42px,7vw,80px);font-weight:900;letter-spacing:-1.5px;margin:14px 0}
+.hero p{color:var(--mut);max-width:640px;margin:0 auto 26px;font-size:20px}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;padding-bottom:70px}
+.card{background:var(--card);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:14px;border-top:6px solid var(--a)}
+.card .t{color:var(--a);font-weight:700;font-size:15px}
+.card h2{font-size:44px;font-weight:900}
+.card p{margin:0;color:var(--mut)}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.card li::before{content:"✓ ";color:var(--a);font-weight:900}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.price{font-size:42px;font-weight:900}
+.band{background:var(--card);padding:70px 0}
+.band h2,.sec h2{font-size:clamp(30px,4vw,42px);font-weight:900;margin-bottom:26px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.tabs button{font:inherit;font-weight:700;font-size:18px;min-height:48px;padding:10px 24px;border-radius:999px;border:2px solid var(--a);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--a);color:#0E0F12}
+.ch{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.ch div{background:var(--bg);border-radius:16px;padding:18px;display:flex;gap:14px}
+.ch b.n{flex:none;width:42px;height:42px;border-radius:12px;background:var(--a);color:#0E0F12;display:grid;place-items:center;font-weight:900}
+.ch span{display:block;color:var(--dim);font-size:15px}
+.sec{padding:70px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.steps div{border-top:4px solid var(--ink);padding-top:16px}
+.steps b{display:block;font-size:22px;margin:4px 0}
+.steps small{color:var(--dim);font-weight:700;font-size:15px}
+.steps p{margin:0;color:var(--mut)}
+.faq{max-width:800px}
+.faq div{margin-bottom:22px}.faq b{font-size:20px}.faq p{margin:6px 0 0;color:var(--mut)}
+footer{border-top:1px solid var(--line);color:#8C887F;font-size:14px;padding:36px 0 50px;line-height:1.7}
+footer b{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.lang{color:var(--mut);text-decoration:none;font-weight:700;margin-inline-end:14px}
+.note{color:var(--dim);font-size:14px;margin:0}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="logo">PROJECT<b> 8</b></div><div><a class="lang" href="../">עברית</a><a class="btn" href="#buy" style="background:var(--ink);font-size:16px;min-height:44px;padding:10px 20px">Pick a guide</a></div></div></header>
+
+<section class="hero"><div class="w">
+<div class="k">Digital guides · 8 weeks · Real food</div>
+<h1>8 weeks.<br>A <span style="color:var(--g)">stronger</span> body.</h1>
+<p>Want to gain mass, lose fat or get lean and defined? Pick your path. Every guide gives you a clear eating and training plan, a sample day of meals, cheap recipes and a weekly shopping list – no expensive powders.</p>
+<div class="row">
+<a class="btn" href="#iron-up" style="background:var(--g)">I want to gain ↑</a>
+<a class="btn" href="#razor" style="background:var(--c)">I want to lose ↓</a>
+<a class="btn" href="#reforge" style="background:var(--r)">I want to get lean ⟳</a>
+</div>
+</div></section>
+
+<section class="w cards" id="buy">
+<article class="card" id="iron-up" style="--a:var(--g)">
+<div class="t">For naturally skinny people who can't gain</div>
+<h2>IRON UP</h2>
+<p>You eat "everything" and don't gain a gram? This guide shows you how to add mass gradually and healthily – what to eat and how to train so the weight turns into muscle.</p>
+<ul><li>A moderate surplus without counting every bite</li><li>6 eating times a day and a sample day</li><li>Strength training 3 times a week</li></ul>
+<div class="buy"><span class="price">₪59</span><a class="btn" style="background:var(--g)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=d79d283e-1f44-4660-8a4d-27049f99118b">Buy now</a></div>
+</article>
+<article class="card" id="razor" style="--a:var(--c)">
+<div class="t">Lose fat and get stronger</div>
+<h2>RAZOR</h2>
+<p>No crash diet and no giving up real food. This guide shows you how to lose fat at a pace you can keep, while holding on to your muscle.</p>
+<ul><li>A moderate deficit, without being hungry all day</li><li>The lean plate and 5 filling recipes</li><li>Strength training 3× a week + a daily walk</li></ul>
+<div class="buy"><span class="price">₪59</span><a class="btn" style="background:var(--c)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=4b7fa873-5673-49c2-abf4-c7f8192f486a">Buy now</a></div>
+</article>
+<article class="card" id="reforge" style="--a:var(--r)">
+<div class="t">For skinny fat: slim in clothes, soft without a shirt</div>
+<h2>REFORGE</h2>
+<p>Rebuild your body: muscle goes up and fat goes down at the same time. The scale barely moves – the mirror changes completely.</p>
+<ul><li>Recomposition explained simply</li><li>Upper / lower training 4 times a week</li><li>How to track progress when the scale doesn't move</li></ul>
+<div class="buy"><span class="price">₪59</span><a class="btn" style="background:var(--r)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=f401d72f-f378-44ec-80c4-81f1113ceae2">Buy now</a></div>
+</article>
+<p class="note">Prices are in Israeli shekels (₪59 ≈ US$16). Your card is charged in shekels; your bank may convert the amount.</p>
+</section>
+
+<section class="band"><div class="w">
+<h2>What you get</h2>
+<div class="tabs" role="tablist" id="tabs">
+<button role="tab" aria-selected="true" data-k="g" style="--a:var(--g)">IRON UP</button>
+<button role="tab" aria-selected="false" data-k="c" style="--a:var(--c)">RAZOR</button>
+<button role="tab" aria-selected="false" data-k="r" style="--a:var(--r)">REFORGE</button>
+</div>
+<div class="ch" id="ch" style="--a:var(--g)"></div>
+</div></section>
+
+<section class="sec"><div class="w">
+<h2>How it works</h2>
+<div class="steps">
+<div><small>1</small><b>Pick your path</b><p>IRON UP, RAZOR or REFORGE – based on your goal.</p></div>
+<div><small>2</small><b>Pay securely</b><p>Card payment on a secure iCredit (Rivhit) checkout page. The page is in Hebrew – just fill in your card details and tap the blue button.</p></div>
+<div><small>3</small><b>Download instantly</b><p>Right after payment, a page opens with a button to download the full guide (PDF) in English or Hebrew.</p></div>
+<div><small>4</small><b>8 weeks of work</b><p>Follow the plan, train, and compare your before and after photos.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="w faq">
+<h2>FAQ</h2>
+<div><b>Which guide is right for me?</b><p>Skinny and want to fill out – IRON UP. Have fat you want to lose – RAZOR. Look slim in clothes but soft without a shirt – REFORGE.</p></div>
+<div><b>Do I need a gym?</b><p>No. Every workout can be done at home, and you can move to a gym later.</p></div>
+<div><b>Do I need powders or supplements?</b><p>No. Everything is built on regular food from any supermarket.</p></div>
+<div><b>How fast will I see results?</b><p>It varies from person to person. The guides aim for gradual, healthy change and don't promise a number of kilos.</p></div>
+<div><b>How do I get the guide?</b><p>Right after payment a page opens with a download button. On iPhone the file is saved in the Files app → Downloads; on Android, in your Downloads folder. Save that page so you can download again later.</p></div>
+</div></section>
+
+<footer><div class="w">
+<b>Project 8</b><br>
+The information in the guides is general only. It is not personal medical or nutrition advice and does not replace a consultation with a doctor or a registered dietitian. Results vary and are not guaranteed. If you have an illness, are pregnant, have a food sensitivity, take medication or struggle with eating, talk to a professional before starting. For ages 18+.
+</div></footer>
+
+<script>
+{
+const D={
+g:[['Who it\'s for','What to realistically expect'],['The principle that moves the scale','A moderate calorie surplus'],['Protein and the winning plate','How much, when and from what food'],['A sample day of eating','6 meals from morning to night'],['5 cheap recipes','Mass shake, shakshuka, mujadara and more'],['Weekly shopping list','Ready to screenshot for the store'],['Basic strength training','3 times a week, at home or in the gym'],['The 8-week plan','What to do at each stage'],['Common mistakes + when to see a dietitian','What stops most people']],
+c:[['Who it\'s for','A healthy rate of loss'],['The principle that burns fat','A moderate deficit, no starving'],['Protein and the lean plate','Keep your muscle'],['A sample day of eating','5 filling meals'],['5 filling recipes','Lentil soup, chicken bowl and more'],['Weekly shopping list','Ready to screenshot for the store'],['Strength + walking','3 workouts a week and a daily walk'],['The 8-week plan','Track weight, waist and photos'],['Common mistakes + when to see a dietitian','What stops most people']],
+r:[['What is skinny fat','And why dieting alone won\'t fix it'],['What is recomposition','Muscle up, fat down'],['The three principles','Strength, protein, maintenance eating'],['Nutrition and a sample day','Training days and rest days'],['5 high-protein recipes','Protein shakshuka and more'],['Upper / lower training','4 times a week'],['The 8-week plan','Measuring when the scale doesn\'t move'],['Common mistakes','Why most skinny-fat people get stuck'],['When to see a dietitian','And when the guide isn\'t right for you']]};
+const C={g:'var(--g)',c:'var(--c)',r:'var(--r)'};
+const ch=document.getElementById('ch'),tabs=document.getElementById('tabs');
+function show(k){ch.style.setProperty('--a',C[k]);ch.innerHTML=D[k].map((x,i)=>`<div><b class="n">${i+1}</b><p style="margin:0"><b>${x[0]}</b><span>${x[1]}</span></p></div>`).join('');for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.k===k)}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+show('g');
+}
+</script>
+</body>
+</html>
