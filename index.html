@@ -31,7 +31,10 @@ header .w{display:flex;justify-content:space-between;align-items:center;gap:12px
 .card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .card li::before{content:"✓ ";color:var(--a);font-weight:900}
 .buy{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
-.price{font-size:42px;font-weight:900}
+.price{font-size:42px;font-weight:900;line-height:1}.price small{display:block;font-size:14px;font-weight:600;color:var(--mut);margin-top:6px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;margin:26px 0 0;color:var(--mut);font-weight:700;font-size:16px}
+.peek{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.peek img{width:100%;border-radius:14px;display:block;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+@media(max-width:700px){.peek{grid-template-columns:1fr 1fr}.peek img:last-child{display:none}}
 .band{background:var(--card);padding:70px 0}
 .band h2,.sec h2{font-size:clamp(30px,4vw,42px);font-weight:900;margin-bottom:26px}
 .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
@@ -74,23 +77,30 @@ footer b{color:var(--ink)}
 <h2>IRON UP</h2>
 <p>אוכל "הכול" ולא עולה גרם? המדריך מלמד איך להוסיף מסה בהדרגה ובצורה בריאה – מה לאכול ואיך להתאמן כדי שהמשקל יהפוך לשריר.</p>
 <ul><li>עודף קלורי מתון בלי לספור כל ביס</li><li>6 פעמי אכילה ביום ויום אכילה לדוגמה</li><li>אימון כוח 3 פעמים בשבוע</li></ul>
-<div class="buy"><span class="price">59 ₪</span><a class="btn" style="background:var(--g)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=d79d283e-1f44-4660-8a4d-27049f99118b">לקנייה</a></div>
+<div class="buy"><span class="price">59 ₪<small>תשלום חד-פעמי · הורדה מיידית</small></span><a class="btn" style="background:var(--g)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=d79d283e-1f44-4660-8a4d-27049f99118b">לקנייה – 59 ₪</a></div>
 </article>
 <article class="card" id="razor" style="--a:var(--c)">
 <div class="t">להוריד שומן ולהתחזק</div>
 <h2>RAZOR</h2>
 <p>בלי דיאטת כאסח ובלי לוותר על אוכל אמיתי. המדריך מלמד איך לרדת בשומן בקצב שמחזיק לאורך זמן ולשמור על השריר בדרך.</p>
 <ul><li>גירעון מתון, בלי להיות רעב כל היום</li><li>הצלחת המחטבת ו-5 מתכונים משביעים</li><li>אימון כוח 3 פעמים בשבוע + הליכה יומית</li></ul>
-<div class="buy"><span class="price">59 ₪</span><a class="btn" style="background:var(--c)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=4b7fa873-5673-49c2-abf4-c7f8192f486a">לקנייה</a></div>
+<div class="buy"><span class="price">59 ₪<small>תשלום חד-פעמי · הורדה מיידית</small></span><a class="btn" style="background:var(--c)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=4b7fa873-5673-49c2-abf4-c7f8192f486a">לקנייה – 59 ₪</a></div>
 </article>
 <article class="card" id="reforge" style="--a:var(--r)">
 <div class="t">ל-skinny fat: רזה בבגדים, רך בלי חולצה</div>
 <h2>REFORGE</h2>
 <p>לבנות את הגוף מחדש: שריר עולה ושומן יורד באותה תקופה. המשקל כמעט לא זז – המראה משתנה לגמרי.</p>
 <ul><li>ריקומפוזישן מוסבר בפשטות</li><li>אימון עליון / תחתון 4 פעמים בשבוע</li><li>איך למדוד התקדמות כשהמשקל לא זז</li></ul>
-<div class="buy"><span class="price">59 ₪</span><a class="btn" style="background:var(--r)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=f401d72f-f378-44ec-80c4-81f1113ceae2">לקנייה</a></div>
+<div class="buy"><span class="price">59 ₪<small>תשלום חד-פעמי · הורדה מיידית</small></span><a class="btn" style="background:var(--r)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=f401d72f-f378-44ec-80c4-81f1113ceae2">לקנייה – 59 ₪</a></div>
 </article>
 </section>
+
+<section class="sec"><div class="w">
+<div class="trust"><span>✓ תשלום מאובטח (iCredit)</span><span>✓ המדריך נפתח מיד אחרי התשלום</span><span>✓ קובץ PDF לשמירה בטלפון</span><span>✓ אוכל רגיל מהסופר, בלי אבקות</span></div>
+<h2 style="margin-top:46px">הצצה לתוך המדריך</h2>
+<p style="color:var(--mut);margin:8px 0 0">כך נראים העמודים של IRON UP. כל מדריך: 8 עמודים מרוכזים – תוכן עניינים, תזונה, יום אכילה לדוגמה, 5 מתכונים, רשימת קניות, אימון ותוכנית ל-8 שבועות.</p>
+<div class="peek"><img src="media/sample-2.jpg" alt="תוכן העניינים של המדריך" loading="lazy"><img src="media/sample-4.jpg" alt="עמוד חלבון ויום אכילה לדוגמה" loading="lazy"><img src="media/sample-6.jpg" alt="עמוד רשימת קניות ואימון" loading="lazy"></div>
+</div></section>
 
 <section class="band"><div class="w">
 <h2>מה מקבלים</h2>
@@ -118,6 +128,8 @@ footer b{color:var(--ink)}
 <div><b>צריך חדר כושר?</b><p>לא חובה. לכל תרגיל יש חלופה לבית, ואפשר לעבור לחדר כושר בהמשך.</p></div>
 <div><b>צריך אבקות או תוספים?</b><p>לא. הכול בנוי מאוכל רגיל שיש בכל סופר.</p></div>
 <div><b>כמה מהר רואים תוצאות?</b><p>זה שונה מאדם לאדם. המדריכים מכוונים לשינוי הדרגתי ובריא, ולא מבטיחים מספר קילו.</p></div>
+<div><b>כמה עמודים יש במדריך?</b><p>8 עמודים מרוכזים בלי חפירות: מה לאכול, כמה, מתכונים, רשימת קניות, אימון ותוכנית שבועית. אפשר לראות דוגמה למעלה.</p></div>
+<div><b>כמה זה עולה?</b><p>59 ₪ לכל מדריך, תשלום חד-פעמי. אין מנוי ואין חיובים נוספים.</p></div>
 <div><b>איך מקבלים את המדריך?</b><p>מיד אחרי התשלום נפתח דף עם כפתור הורדה. באייפון הקובץ נשמר באפליקציית "קבצים" ← "הורדות", ובאנדרואיד בתיקיית ההורדות. כדאי לשמור את הדף כדי להוריד שוב בהמשך.</p></div>
 </div></section>
 
