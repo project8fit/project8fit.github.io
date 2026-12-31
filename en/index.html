@@ -54,10 +54,12 @@ footer b{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .lang{color:var(--mut);text-decoration:none;font-weight:700;margin-inline-end:14px}
 .note{color:var(--dim);font-size:14px;margin:0}
+.lang-tog{display:inline-flex;border:2px solid rgba(255,255,255,.25);border-radius:999px;overflow:hidden;margin-inline-end:12px;font-weight:800;font-size:15px}.lang-tog a,.lang-tog span{padding:9px 14px;text-decoration:none;color:var(--mut)}.lang-tog span{background:var(--ink);color:#0B0C0F}
+@media(max-width:480px){header .w{flex-wrap:nowrap;gap:8px}.lang-tog{font-size:13px;margin-inline-end:6px}.lang-tog a,.lang-tog span{padding:7px 10px}header .btn{font-size:13px!important;padding:8px 12px!important;min-height:36px!important}header .logo{font-size:20px;white-space:nowrap}header .w>div{display:flex;align-items:center;flex-wrap:nowrap}}
 </style>
 </head>
 <body>
-<header><div class="w"><div class="logo">PROJECT<b> 8</b></div><div><a class="lang" href="../">עברית</a><a class="btn" href="#buy" style="background:var(--ink);font-size:16px;min-height:44px;padding:10px 20px">Pick a guide</a></div></div></header>
+<header><div class="w"><div class="logo">PROJECT<b> 8</b></div><div><span class="lang-tog" dir="ltr"><a href="../">עברית</a><span>English</span></span><a class="btn" href="#buy" style="background:var(--ink);font-size:16px;min-height:44px;padding:10px 20px">Pick a guide</a></div></div></header>
 
 <section class="hero"><div class="w">
 <div class="k">Digital guides · 8 weeks · Real food</div>

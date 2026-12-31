@@ -55,10 +55,12 @@ header .w{display:flex;justify-content:space-between;align-items:center;gap:12px
 footer{border-top:1px solid var(--line);color:#8C887F;font-size:14px;padding:36px 0 50px;line-height:1.7}
 footer b{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.lang-tog{display:inline-flex;border:2px solid rgba(255,255,255,.25);border-radius:999px;overflow:hidden;margin-inline-end:12px;font-weight:800;font-size:15px}.lang-tog a,.lang-tog span{padding:9px 14px;text-decoration:none;color:var(--mut)}.lang-tog span{background:var(--ink);color:#0B0C0F}
+@media(max-width:480px){header .w{flex-wrap:nowrap;gap:8px}.lang-tog{font-size:13px;margin-inline-end:6px}.lang-tog a,.lang-tog span{padding:7px 10px}header .btn{font-size:13px!important;padding:8px 12px!important;min-height:36px!important}header .logo{font-size:20px;white-space:nowrap}header .w>div{display:flex;align-items:center;flex-wrap:nowrap}}
 </style>
 </head>
 <body>
-<header><div class="w"><div class="logo">פרויקט<b> 8</b></div><div><a href="en/" style="color:var(--mut);text-decoration:none;font-weight:700;margin-inline-end:14px">English</a><a class="btn" href="#buy" style="background:var(--ink);font-size:16px;min-height:44px;padding:10px 20px">לבחור מדריך</a></div></div></header>
+<header><div class="w"><div class="logo">פרויקט<b> 8</b></div><div><span class="lang-tog"><span>עברית</span><a href="en/">English</a></span><a class="btn" href="#buy" style="background:var(--ink);font-size:16px;min-height:44px;padding:10px 20px">לבחור מדריך</a></div></div></header>
 
 <section class="hero"><div class="w">
 <div class="k">מדריכים דיגיטליים · 8 שבועות · אוכל אמיתי</div>
